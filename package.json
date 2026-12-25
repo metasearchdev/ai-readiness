@@ -34,11 +34,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/metasearchcomtr/ai-readiness.git"
+    "url": "git+https://github.com/metasearchdev/ai-readiness.git"
   },
-  "homepage": "https://metasearch.com.tr/en/tools/travel-ai-readiness-checker",
+  "homepage": "https://metasearch.dev/tools/travel-ai-readiness-checker",
   "bugs": {
-    "url": "https://github.com/metasearchcomtr/ai-readiness/issues"
+    "url": "https://github.com/metasearchdev/ai-readiness/issues"
   },
   "keywords": [
     "geo",

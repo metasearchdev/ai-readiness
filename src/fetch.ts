@@ -22,7 +22,7 @@ function readPackageVersion(): string {
 const PKG_VERSION = readPackageVersion();
 
 const DEFAULT_USER_AGENT =
-  `Mozilla/5.0 (compatible; MetasearchAiReadinessCLI/${PKG_VERSION}; +https://metasearch.com.tr/en/tools/travel-ai-readiness-checker)`;
+  `Mozilla/5.0 (compatible; MetasearchAiReadinessCLI/${PKG_VERSION}; +https://metasearch.dev/tools/travel-ai-readiness-checker)`;
 const DEFAULT_HTML_MAX_BYTES = 1_500_000;
 const DEFAULT_TEXT_MAX_BYTES = 262_144;
 const DEFAULT_MAIN_TIMEOUT_MS = 8_000;

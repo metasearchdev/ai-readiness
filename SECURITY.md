@@ -17,4 +17,4 @@ The `--allow-private` flag / `allowPrivateHosts: true` option is intended strict
 
 ## Reporting a vulnerability
 
-If you discover a security vulnerability, please report it privately to `hello@metasearch.com.tr` instead of opening a public issue.
+If you discover a security vulnerability, please report it privately to `hello@metasearch.dev` instead of opening a public issue.

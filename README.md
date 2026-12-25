@@ -1,14 +1,14 @@
 # @metasearch/ai-readiness
 
 [![npm version](https://img.shields.io/npm/v/%40metasearch%2Fai-readiness)](https://www.npmjs.com/package/@metasearch/ai-readiness)
-[![CI](https://github.com/metasearchcomtr/ai-readiness/actions/workflows/ci.yml/badge.svg)](https://github.com/metasearchcomtr/ai-readiness/actions/workflows/ci.yml)
+[![CI](https://github.com/metasearchdev/ai-readiness/actions/workflows/ci.yml/badge.svg)](https://github.com/metasearchdev/ai-readiness/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Zero-dependency CLI and Node.js SDK that audits hotel, OTA, airline and travel websites across **25 technical signals** using the **v2.0 Dual-Score model** for AI Search (GEO/AEO) readiness — ChatGPT, Gemini, Claude and Perplexity.
 
-- **Web tool:** https://metasearch.com.tr/en/tools/travel-ai-readiness-checker
-- **MCP server (`audit_travel_ai_readiness`):** https://metasearch.com.tr/en/mcp
-- **Companion hotel feed validator:** https://github.com/metasearchcomtr/feed-validator
+- **Web tool:** https://metasearch.dev/tools/travel-ai-readiness-checker (Turkish: https://metasearch.com.tr/tools/travel-ai-readiness-checker)
+- **MCP server (`audit_travel_ai_readiness`):** https://metasearch.dev/mcp (`https://mcp.metasearch.dev/mcp`)
+- **Companion hotel feed validator:** https://github.com/metasearchdev/feed-validator
 
 ## Install
 
