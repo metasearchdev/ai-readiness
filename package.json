@@ -1,6 +1,6 @@
 {
   "name": "@metasearch/ai-readiness",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Travel AI Search (GEO/AEO) readiness checker CLI and Node.js SDK — v2.0 dual-score 25-signal audit for AI crawlers, Travel JSON-LD, SSR HTML, llms.txt and MCP discovery.",
   "type": "module",
   "license": "MIT",

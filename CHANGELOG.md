@@ -2,6 +2,11 @@
 
 All notable changes to `@metasearch/ai-readiness` are documented here.
 
+## 0.2.1 — 2026-12-26
+
+### Changed
+- Migrated package metadata (`repository`, `homepage`, `bugs`), scanner `User-Agent` URL, diagnostic guide URLs, and README/SECURITY links to `https://metasearch.dev` and `github.com/metasearchdev/ai-readiness`.
+
 ## 0.2.0 — 2026-12-15
 
 ### Breaking Changes
