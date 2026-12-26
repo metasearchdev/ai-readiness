@@ -35,10 +35,10 @@ jobs:
   engine-parity:
     runs-on: ubuntu-latest
     env:
-      METASEARCH_SITE_RAW_URL: ${{ vars.METASEARCH_SITE_AI_ENGINE_URL || 'https://raw.githubusercontent.com/metasearchcomtr/metasearch/master/lib/ai-readiness-engine.ts' }}
+      METASEARCH_SITE_RAW_URL: ${{ vars.METASEARCH_SITE_AI_ENGINE_URL || 'https://raw.githubusercontent.com/metasearchdev/metasearch/master/lib/ai-readiness-engine.ts' }}
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
-      - name: Verify 1:1 parity with metasearch.com.tr ai-readiness-engine.ts
+      - name: Verify 1:1 parity with metasearch.dev ai-readiness-engine.ts
         env:
           GITHUB_TOKEN: ${{ secrets.METASEARCH_SITE_READ_TOKEN }}
         run: |
@@ -49,7 +49,7 @@ jobs:
           fi
           HTTP_CODE="$(curl -sSL -w '%{http_code}' "${AUTH_HEADER[@]}" "$METASEARCH_SITE_RAW_URL" -o /tmp/site-ai-engine.ts)"
           if [ "$HTTP_CODE" = "404" ] && [ -z "${GITHUB_TOKEN:-}" ]; then
-            echo "::warning::Skipping remote engine parity check: metasearchcomtr/metasearch is private and METASEARCH_SITE_READ_TOKEN is not configured."
+            echo "::warning::Skipping remote engine parity check: metasearchdev/metasearch is private and METASEARCH_SITE_READ_TOKEN is not configured."
             exit 0
           fi
           if [ "$HTTP_CODE" != "200" ]; then
